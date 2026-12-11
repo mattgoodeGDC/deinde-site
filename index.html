@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="Deinde. A CRM for high-touch solopreneurs. Coming soon.">
+<meta name="theme-color" content="#1E2430">
+<title>Deinde – coming soon</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  @font-face { font-family: "Newsreader"; font-style: normal; font-weight: 400; font-display: swap; src: url("/fonts/newsreader-latin-400-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Newsreader"; font-style: normal; font-weight: 500; font-display: swap; src: url("/fonts/newsreader-latin-500-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Inter"; font-style: normal; font-weight: 400; font-display: swap; src: url("/fonts/inter-latin-400-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Inter"; font-style: normal; font-weight: 500; font-display: swap; src: url("/fonts/inter-latin-500-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Inter"; font-style: normal; font-weight: 600; font-display: swap; src: url("/fonts/inter-latin-600-normal.woff2") format("woff2"); }
+
+  @font-face { font-family: "Newsreader"; font-style: italic; font-weight: 400; font-display: swap; src: url("/fonts/newsreader-latin-400-italic.woff2") format("woff2"); }
+  :root {
+    --bg: #1E2430; --fg: #F6F3EC; --muted: #9DBFB2; --accent: #3F9A72; --accent-text: #9DBFB2;
+    --bar1: #F6F3EC; --bar2: #9DBFB2; --bar3: #A39C8E; --btn-bg: #F6F3EC; --btn-fg: #1E2430; --field: #F3E1E0; --field-bg: #F3E1E0;
+    --serif: "Newsreader", Georgia, serif;
+    --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --gutter: clamp(24px, 7vw, 112px);
+    --indent: clamp(36px, 4.5vw, 56px);
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--sans); font-size: 16px; line-height: 1.55; }
+  .sheet { min-height: 100vh; min-height: 100svh; display: grid; grid-template-rows: auto 1fr auto; padding: clamp(28px, 5vw, 56px) var(--gutter); gap: clamp(40px, 6vw, 72px); }
+  .day { margin: 0; font-family: var(--serif); font-size: clamp(1.75rem, 3.4vw, 2.75rem); line-height: 1.2; color: var(--muted); }
+  .list { list-style: none; margin: 0; padding: 0 0 0 var(--indent); align-self: center; width: 100%; max-width: 1040px; display: flex; flex-direction: column; gap: clamp(40px, 5vw, 56px); }
+  .list li { position: relative; }
+  .list li::before { content: ""; display: block; height: 8px; border-radius: 4px; background: var(--bar2); margin-bottom: clamp(18px, 2.2vw, 26px); }
+  .list li:nth-child(1)::before { width: 61%; height: 10px; border-radius: 5px; background: var(--bar1); }
+  .list li:nth-child(2)::before { width: 100%; }
+  .list li:nth-child(3)::before { width: 72%; background: var(--bar3, var(--bar2)); }
+  .list li:nth-child(1)::after { content: ""; position: absolute; top: -6px; left: calc(-1 * var(--indent)); width: 22px; height: 22px; border-radius: 50%; background: var(--accent); }
+  h1 { margin: 0 0 clamp(24px, 3vw, 32px); font-family: var(--serif); font-weight: 400; font-size: clamp(2.5rem, 6.6vw, 5.75rem); line-height: 1.04; letter-spacing: -0.01em; max-width: 12em; text-wrap: balance; }
+  .dot { color: var(--accent); }
+  .item { margin: 0; font-family: var(--serif); font-size: clamp(1.3rem, 2.6vw, 2rem); line-height: 1.3; color: #F6F3EC; max-width: 30em; }
+  .signup { max-width: 520px; }
+  .signup label { display: block; margin-bottom: 10px; color: #D8D1C2; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .row input, .row button { font: inherit; min-height: 48px; border-radius: 6px; }
+  .row input { flex: 1 1 15rem; min-width: 0; padding: 0 14px; color: #1E2430; background: var(--field-bg); border: 1px solid var(--field); }
+  .row input::placeholder { color: #5B6270; opacity: 1; }
+  .row button { flex: 0 0 auto; padding: 0 20px; font-weight: 600; color: var(--btn-fg); background: var(--btn-bg); border: 1px solid var(--btn-bg); cursor: pointer; }
+  .row button:hover { filter: brightness(1.08); }
+  .fine { margin: 10px 0 0; font-size: 13px; line-height: 1.4; color: #D8D1C2; }
+  a { color: var(--accent-text); font-weight: 600; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+  a:hover { color: var(--fg); }
+  :focus-visible { outline: 2px solid var(--accent-text); outline-offset: 3px; }
+  .story {
+    margin-left: var(--indent);
+    max-width: 1040px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(240px, 380px);
+    border-radius: 8px;
+    overflow: hidden;
+    background: #F6F3EC;
+    color: #1E2430;
+  }
+  .note { margin: 0; padding: clamp(32px, 4.5vw, 64px); display: flex; flex-direction: column; justify-content: center; }
+  .note blockquote { margin: 0; }
+  .note p { margin: 0; font-family: var(--serif); font-style: italic; font-size: clamp(1.25rem, 2.1vw, 1.625rem); line-height: 1.45; color: #1E2430; text-wrap: pretty; }
+  .note figcaption { margin-top: 28px; padding-top: 18px; border-top: 1px solid #D8D1C2; display: flex; flex-direction: column; gap: 2px; }
+  .note .who { font-size: 15px; font-weight: 600; color: #2F5D50; }
+  .note .role { font-size: 13px; color: #5B6270; }
+  .portrait { display: block; width: 100%; height: 100%; object-fit: cover; }
+  @media (max-width: 860px) {
+    .story { grid-template-columns: 1fr; margin-left: 0; }
+    .portrait { order: -1; height: auto; aspect-ratio: 4 / 5; max-height: 460px; object-position: top; }
+  }
+  footer { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 32px; }
+  .lockup { margin: 0; font-size: clamp(40px, 4vw, 56px); line-height: 1; white-space: nowrap; }
+  /* Mark file as supplied: 1em box, arrow on the wordmark's x-height centre line (x-height 0.45em), gap 0.2 of the mark. */
+  .lockup img { display: inline-block; width: 1em; height: 1em; vertical-align: -0.275em; margin-right: 0.2em; }
+  .wordmark { font-family: var(--serif); font-weight: 500; line-height: 1; letter-spacing: -0.02em; }
+  .said { margin: 10px 0 0; font-size: 13px; line-height: 1.4; color: var(--muted); }
+  .maker { display: flex; flex-direction: column; align-items: flex-start; }
+  .maker p { margin: 0 0 8px; font-size: 13px; line-height: 1.4; color: var(--muted); }
+  .maker img { display: block; height: 46px; width: auto; }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <p class="day" id="day">Today</p>
+  <ol class="list">
+    <li>
+      <h1>A CRM for <span style="white-space: nowrap">high-touch</span> solopreneurs<span class="dot">.</span></h1>
+      <form class="signup" action="https://app.kit.com/forms/10319139/subscriptions" method="post">
+        <label for="email">To hear when it opens:</label>
+        <div class="row">
+          <input id="email" name="email_address" type="email" autocomplete="email" required placeholder="you@example.com">
+          <button type="submit">Join the list</button>
+        </div>
+        <p class="fine">No spam. Unsubscribe any time. Or write to <a href="mailto:hello@deinde.ai">hello@deinde.ai</a></p>
+      </form>
+    </li>
+    <li><p class="item">Every lead in one place, scored against your own rules.</p></li>
+    <li><p class="item">Each morning, the next step for each person. Nothing goes out until you approve it.</p></li>
+  </ol>
+  <section class="story" aria-label="Why I built it">
+    <figure class="note">
+      <blockquote>
+        <p>Thirty clients. That’s my whole book. Every CRM I tried was built for a sales floor: pipelines, stages, and more data than I will ever have, all before it would tell me who to call next. So I built my own: a CRM sized for one person and thirty relationships.</p>
+      </blockquote>
+      <figcaption><span class="who">Matt Goode</span><span class="role">Founder, Goode Design &amp; Consulting</span></figcaption>
+    </figure>
+    <img class="portrait" src="/matt-goode.jpg" alt="Matt Goode" width="819" height="1024">
+  </section>
+  <footer>
+    <div>
+      <p class="lockup" role="img" aria-label="deinde."><img src="/mark-on-ink.svg" alt=""><span class="wordmark" aria-hidden="true">deinde<span class="dot">.</span></span></p>
+      <p class="said">Said DAY-in-day. Latin for “next.”</p>
+    </div>
+    <div class="maker">
+      <p>A product of</p>
+      <img src="/gdc-lockup-dark.svg" alt="Goode Design &amp; Consulting">
+    </div>
+  </footer>
+</div>
+<script>
+  try { document.getElementById("day").textContent = new Date().toLocaleDateString("en-US", { weekday: "long" }); } catch (e) {}
+</script>
+</body>
+</html>
