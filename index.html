@@ -56,6 +56,8 @@
   :focus-visible { outline: 2px solid var(--accent-text); outline-offset: 3px; }
   .how-title { margin: 0 0 clamp(28px, 3.5vw, 44px) var(--indent); max-width: 1040px; font-family: var(--serif); font-weight: 400; font-size: clamp(1.5rem, 2.6vw, 2.125rem); line-height: 1.2; color: #F6F3EC; text-wrap: balance; }
   @media (max-width: 860px) { .how-title { margin-left: 0; } }
+  .works { margin: clamp(24px, 3vw, 36px) 0 0 var(--indent); font-size: 14px; line-height: 1.45; color: var(--muted); }
+  @media (max-width: 860px) { .works { margin-left: 0; } }
   .flow { list-style: none; margin: 0 0 0 var(--indent); padding: 0; max-width: 1040px; display: flex; align-items: flex-start; }
   .flow .step { flex: 0 0 clamp(150px, 13vw, 184px); display: flex; flex-direction: column; align-items: center; text-align: center; }
   .flow .icon { width: 88px; height: 88px; border-radius: 50%; border: 2px solid #9DBFB2; display: grid; place-items: center; flex: none; }
@@ -138,10 +140,11 @@
     <li class="link" aria-hidden="true"><svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#9DBFB2" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h9M9 8l4 4-4 4"/><circle cx="19" cy="12" r="2.75" fill="#3F9A72" stroke="none"/></svg></li>
     <li class="step"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#F6F3EC" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 9.5h16"/><circle cx="15.5" cy="15" r="2.5" fill="#3F9A72" stroke="none"/></svg></span><span class="txt"><span class="h">You set the cadence</span><span class="p">How often you want to reach each person.</span></span></li>
     <li class="link" aria-hidden="true"><svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#9DBFB2" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h9M9 8l4 4-4 4"/><circle cx="19" cy="12" r="2.75" fill="#3F9A72" stroke="none"/></svg></li>
-    <li class="step"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#F6F3EC" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8 10V7a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2v-1"/><path d="M11 3v4M18 3v4M8 9.5h13"/><path d="M3 14h11M12 12l2 2-2 2"/></svg></span><span class="txt"><span class="h">On your calendar</span><span class="p">A full briefing for each person: their score and past conversations.</span></span></li>
+    <li class="step"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#F6F3EC" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8 10V7a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2v-1"/><path d="M11 3v4M18 3v4M8 9.5h13"/><path d="M3 14h11M12 12l2 2-2 2"/></svg></span><span class="txt"><span class="h">On your calendar</span><span class="p">Clients, prospects and time for your tasks, each with a full briefing.</span></span></li>
     <li class="link" aria-hidden="true"><svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#9DBFB2" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h9M9 8l4 4-4 4"/><circle cx="19" cy="12" r="2.75" fill="#3F9A72" stroke="none"/></svg></li>
     <li class="step done"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#1E2430" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17h1.5M7.5 17h2.5M13 17h8"/><circle cx="6" cy="17" r="1.5"/><circle cx="11.5" cy="17" r="1.5"/><path d="M14.5 10.5l2.25 2.25L21 8"/></svg></span><span class="txt"><span class="h">You close the loop</span><span class="p">How did it go? What&#8217;s next? Your answers feed back in, so it learns.</span></span></li>
   </ol>
+  <p class="works">Works with Calendly, Google Calendar and Outlook.</p>
   </div>
   <section class="story" aria-label="Why I built it">
     <figure class="note">
