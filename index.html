@@ -54,6 +54,24 @@
   a { color: var(--accent-text); font-weight: 600; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
   a:hover { color: var(--fg); }
   :focus-visible { outline: 2px solid var(--accent-text); outline-offset: 3px; }
+  .flow { list-style: none; margin: 0 0 0 var(--indent); padding: 0; max-width: 1040px; display: flex; align-items: flex-start; }
+  .flow .step { flex: 0 0 clamp(164px, 15vw, 204px); display: flex; flex-direction: column; align-items: center; text-align: center; }
+  .flow .icon { width: 88px; height: 88px; border-radius: 50%; border: 2px solid #9DBFB2; display: grid; place-items: center; flex: none; }
+  .flow .done .icon { background: #F6F3EC; border-color: #F6F3EC; }
+  .flow .txt { display: flex; flex-direction: column; gap: 6px; margin-top: 18px; }
+  .flow .h { font-family: var(--serif); font-size: clamp(1.125rem, 1.55vw, 1.375rem); line-height: 1.2; color: #F6F3EC; }
+  .flow .p { font-size: 14px; line-height: 1.45; color: var(--muted); }
+  .flow .link { flex: 1 1 0; min-width: 32px; height: 88px; display: grid; place-items: center; }
+  .flow .link svg { width: min(56px, 100%); height: auto; }
+  @media (max-width: 860px) {
+    .flow { flex-direction: column; margin-left: 0; }
+    .flow .step { flex: none; flex-direction: row; align-items: center; text-align: left; gap: 18px; }
+    .flow .icon { width: 64px; height: 64px; }
+    .flow .icon svg { width: 30px; height: 30px; }
+    .flow .txt { margin-top: 0; }
+    .flow .link { flex: none; width: 64px; height: 40px; }
+    .flow .link svg { width: 36px; transform: rotate(90deg); }
+  }
   .story {
     margin-left: var(--indent);
     max-width: 1040px;
@@ -107,8 +125,15 @@
         <p class="fine">No spam. Unsubscribe any time. Or write to <a href="mailto:hello@deinde.ai">hello@deinde.ai</a></p>
       </form>
     </li>
-    <li><p class="item">Every lead in one place, scored against your own rules.</p></li>
-    <li><p class="item">Each morning, the next step for each person. Nothing goes out until you approve it.</p></li>
+  </ol>
+  <ol class="flow" aria-label="How Deinde works">
+    <li class="step"><span class="icon" aria-hidden="true"><svg viewBox="0 0 40 40" width="40" height="40" fill="none" stroke="#F6F3EC" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 22l5-13h20l5 13v9H5z"/><path d="M5 22h9l2 4h8l2-4h9"/></svg></span><span class="txt"><span class="h">Leads come in</span><span class="p">Every lead, in one place.</span></span></li>
+    <li class="link" aria-hidden="true"><svg viewBox="0 0 56 20" width="56" height="20"><path d="M4 10h32M30 4l6 6-6 6" fill="none" stroke="#9DBFB2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="48" cy="10" r="4" fill="#3F9A72"/></svg></li>
+    <li class="step"><span class="icon" aria-hidden="true"><svg viewBox="0 0 40 40" width="40" height="40" fill="none" stroke="#F6F3EC" stroke-width="2.5" stroke-linecap="round"><path d="M8 32V22M16 32V14M24 32V18M32 32V8"/></svg></span><span class="txt"><span class="h">Scored by your rules</span><span class="p">You decide what makes a good fit.</span></span></li>
+    <li class="link" aria-hidden="true"><svg viewBox="0 0 56 20" width="56" height="20"><path d="M4 10h32M30 4l6 6-6 6" fill="none" stroke="#9DBFB2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="48" cy="10" r="4" fill="#3F9A72"/></svg></li>
+    <li class="step"><span class="icon" aria-hidden="true"><svg viewBox="0 0 40 40" width="40" height="40" fill="none" stroke="#F6F3EC" stroke-width="2.5" stroke-linecap="round"><circle cx="9" cy="11" r="2.5" fill="#3F9A72" stroke="none"/><circle cx="9" cy="20" r="1.5" fill="#F6F3EC" stroke="none"/><circle cx="9" cy="29" r="1.5" fill="#F6F3EC" stroke="none"/><path d="M15 11h18M15 20h14M15 29h16"/></svg></span><span class="txt"><span class="h">Your morning list</span><span class="p">The next step for each person.</span></span></li>
+    <li class="link" aria-hidden="true"><svg viewBox="0 0 56 20" width="56" height="20"><path d="M4 10h32M30 4l6 6-6 6" fill="none" stroke="#9DBFB2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="48" cy="10" r="4" fill="#3F9A72"/></svg></li>
+    <li class="step done"><span class="icon" aria-hidden="true"><svg viewBox="0 0 40 40" width="40" height="40" fill="none" stroke="#1E2430" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21l7 7 15-16"/></svg></span><span class="txt"><span class="h">You approve</span><span class="p">Nothing goes out until you say so.</span></span></li>
   </ol>
   <section class="story" aria-label="Why I built it">
     <figure class="note">
