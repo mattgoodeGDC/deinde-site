@@ -32,9 +32,9 @@
   .sheet { min-height: 100vh; min-height: 100svh; display: grid; grid-template-rows: auto 1fr auto; padding: clamp(28px, 5vw, 56px) var(--gutter); gap: clamp(40px, 6vw, 72px); }
   .day { margin: 0; font-family: var(--serif); font-size: clamp(1.75rem, 3.4vw, 2.75rem); line-height: 1.2; color: var(--muted); }
   .preview { margin: 4px 0 0; font-size: 14px; line-height: 1.4; color: var(--muted); }
-  .list { list-style: none; margin: 0; padding: 0 0 0 var(--indent); align-self: center; width: 100%; max-width: 1040px; display: flex; flex-direction: column; gap: clamp(40px, 5vw, 56px); }
+  .list { list-style: none; margin: 0; padding: 0 0 0 var(--indent); align-self: center; width: 100%; max-width: 1040px; display: flex; flex-direction: column; gap: clamp(36px, 4vw, 48px); }
   .list li { position: relative; }
-  .list li::before { content: ""; display: block; height: 8px; border-radius: 4px; background: var(--bar2); margin-bottom: clamp(18px, 2.2vw, 26px); }
+  .list li::before { content: ""; display: block; height: 8px; border-radius: 4px; background: var(--bar2); margin-bottom: clamp(12px, 1.4vw, 16px); }
   .list li:nth-child(1)::before { width: 61%; height: 10px; border-radius: 5px; background: var(--bar1); }
   .list li:nth-child(2)::before { width: 100%; }
   .list li:nth-child(3)::before { width: 72%; background: var(--bar3, var(--bar2)); }
@@ -75,12 +75,13 @@
     .story { grid-template-columns: 1fr; margin-left: 0; }
     .portrait { order: -1; height: auto; aspect-ratio: 4 / 5; max-height: 460px; object-position: top; }
   }
-  footer { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 32px; }
+  footer { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 32px; margin-left: var(--indent); max-width: 1040px; }
+  @media (max-width: 860px) { footer { margin-left: 0; } }
   .lockup { margin: 0; font-size: clamp(56px, 7vw, 96px); line-height: 1; white-space: nowrap; }
   /* Mark file as supplied: 1em box, arrow on the wordmark's x-height centre line (x-height 0.45em), gap 0.2 of the mark. */
-  .lockup img { display: inline-block; width: 1em; height: 1em; vertical-align: -0.275em; margin-right: 0.2em; }
+  .lockup img { display: inline-block; width: 1em; height: 1em; vertical-align: -0.275em; margin-right: 0.2em; margin-left: -0.125em; }
   .wordmark { font-family: var(--serif); font-weight: 500; line-height: 1; letter-spacing: -0.02em; }
-  .said { margin: 10px 0 0; font-size: 13px; line-height: 1.4; color: var(--muted); }
+  .said { margin: 10px 0 0; font-size: 15px; line-height: 1.4; color: #F3E1E0; }
   .maker { display: flex; flex-direction: column; align-items: flex-start; }
   .maker p { margin: 0 0 8px; font-size: 13px; line-height: 1.4; color: var(--muted); }
   .maker img { display: block; height: 46px; width: auto; }
