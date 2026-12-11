@@ -64,16 +64,16 @@
   .flow .h { font-family: var(--serif); font-size: clamp(1.0625rem, 1.35vw, 1.25rem); line-height: 1.2; color: #F6F3EC; }
   .flow .p { font-size: 14px; line-height: 1.45; color: var(--muted); text-wrap: balance; }
   .flow .link { flex: 1 1 0; min-width: 24px; height: 88px; display: grid; place-items: center; }
-  .flow .link svg { width: min(56px, 100%); height: auto; }
+  .flow .link svg { width: min(32px, 100%); height: auto; }
   @media (max-width: 860px) { .flow { margin-left: 0; } }
   @media (max-width: 1100px) {
     .flow { flex-direction: column; }
     .flow .step { flex: none; flex-direction: row; align-items: center; text-align: left; gap: 18px; }
     .flow .icon { width: 64px; height: 64px; }
-    .flow .icon svg { width: 30px; height: 30px; }
+    .flow .icon svg { width: 32px; height: 32px; }
     .flow .txt { margin-top: 0; }
     .flow .link { flex: none; width: 64px; height: 40px; }
-    .flow .link svg { width: 36px; transform: rotate(90deg); }
+    .flow .link svg { width: 26px; transform: rotate(90deg); }
   }
   .story {
     margin-left: var(--indent);
@@ -132,15 +132,15 @@
   <div class="how">
   <h2 class="how-title">Plan your day where you already plan your day<span class="dot">.</span></h2>
   <ol class="flow" aria-label="How Deinde works">
-    <li class="step"><span class="icon" aria-hidden="true"><svg viewBox="0 0 40 40" width="40" height="40" fill="none" stroke="#F6F3EC" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 22l5-13h20l5 13v9H5z"/><path d="M5 22h9l2 4h8l2-4h9"/></svg></span><span class="txt"><span class="h">Leads come in</span><span class="p">Surveys, mailing lists, business cards. Many ways in.</span></span></li>
-    <li class="link" aria-hidden="true"><svg viewBox="0 0 56 20" width="56" height="20"><path d="M4 10h32M30 4l6 6-6 6" fill="none" stroke="#9DBFB2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="48" cy="10" r="4" fill="#3F9A72"/></svg></li>
-    <li class="step"><span class="icon" aria-hidden="true"><svg viewBox="0 0 40 40" width="40" height="40" fill="none" stroke="#F6F3EC" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 32V22M16 32V14M24 32V18M32 32V8"/></svg></span><span class="txt"><span class="h">Scored by your rules</span><span class="p">Rules that learn and get better over time.</span></span></li>
-    <li class="link" aria-hidden="true"><svg viewBox="0 0 56 20" width="56" height="20"><path d="M4 10h32M30 4l6 6-6 6" fill="none" stroke="#9DBFB2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="48" cy="10" r="4" fill="#3F9A72"/></svg></li>
-    <li class="step"><span class="icon" aria-hidden="true"><svg viewBox="0 0 40 40" width="40" height="40" fill="none" stroke="#F6F3EC" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M31 15a12 12 0 0 0-21-3"/><path d="M9 25a12 12 0 0 0 21 3"/><path d="M10 6v6h6M30 34v-6h-6"/></svg></span><span class="txt"><span class="h">You set the cadence</span><span class="p">How often you want to reach each person.</span></span></li>
-    <li class="link" aria-hidden="true"><svg viewBox="0 0 56 20" width="56" height="20"><path d="M4 10h32M30 4l6 6-6 6" fill="none" stroke="#9DBFB2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="48" cy="10" r="4" fill="#3F9A72"/></svg></li>
-    <li class="step"><span class="icon" aria-hidden="true"><svg viewBox="0 0 40 40" width="40" height="40" fill="none" stroke="#F6F3EC" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="9" width="28" height="25" rx="3"/><path d="M6 17h28M13 5v7M27 5v7"/><circle cx="14" cy="25" r="2.5" fill="#3F9A72" stroke="none"/></svg></span><span class="txt"><span class="h">On your calendar</span><span class="p">A full briefing for each person: their score and past conversations.</span></span></li>
-    <li class="link" aria-hidden="true"><svg viewBox="0 0 56 20" width="56" height="20"><path d="M4 10h32M30 4l6 6-6 6" fill="none" stroke="#9DBFB2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="48" cy="10" r="4" fill="#3F9A72"/></svg></li>
-    <li class="step done"><span class="icon" aria-hidden="true"><svg viewBox="0 0 40 40" width="40" height="40" fill="none" stroke="#1E2430" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M30 14H15a7 7 0 0 0 0 14h4"/><path d="M25 8l6 6-6 6"/><circle cx="27" cy="28" r="3" fill="#3F9A72" stroke="none"/></svg></span><span class="txt"><span class="h">You close the loop</span><span class="p">How did it go? What&#8217;s next? Your answers feed back in, so it learns.</span></span></li>
+    <li class="step"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#F6F3EC" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14.5V19a1.5 1.5 0 0 0 1.5 1.5h15A1.5 1.5 0 0 0 21 19v-4.5"/><path d="M3 14.5h5l1.5 2.5h5l1.5-2.5h5"/><path d="M9 3v7.5M7 8.5l2 2 2-2"/><path d="M20 4l-5 6.5M17.81 10.13L15 10.5l-.37-2.81"/></svg></span><span class="txt"><span class="h">Leads come in</span><span class="p">Surveys, mailing lists, business cards. Many ways in.</span></span></li>
+    <li class="link" aria-hidden="true"><svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#9DBFB2" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h9M9 8l4 4-4 4"/><circle cx="19" cy="12" r="2.75" fill="#3F9A72" stroke="none"/></svg></li>
+    <li class="step"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#F6F3EC" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 5H6.5l6 7-6 7h11"/></svg></span><span class="txt"><span class="h">Scored by your rules</span><span class="p">Rules that learn and get better over time.</span></span></li>
+    <li class="link" aria-hidden="true"><svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#9DBFB2" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h9M9 8l4 4-4 4"/><circle cx="19" cy="12" r="2.75" fill="#3F9A72" stroke="none"/></svg></li>
+    <li class="step"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#F6F3EC" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 9.5h16"/><circle cx="15.5" cy="15" r="2.5" fill="#3F9A72" stroke="none"/></svg></span><span class="txt"><span class="h">You set the cadence</span><span class="p">How often you want to reach each person.</span></span></li>
+    <li class="link" aria-hidden="true"><svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#9DBFB2" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h9M9 8l4 4-4 4"/><circle cx="19" cy="12" r="2.75" fill="#3F9A72" stroke="none"/></svg></li>
+    <li class="step"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#F6F3EC" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8 10V7a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2v-1"/><path d="M11 3v4M18 3v4M8 9.5h13"/><path d="M3 14h11M12 12l2 2-2 2"/></svg></span><span class="txt"><span class="h">On your calendar</span><span class="p">A full briefing for each person: their score and past conversations.</span></span></li>
+    <li class="link" aria-hidden="true"><svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#9DBFB2" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h9M9 8l4 4-4 4"/><circle cx="19" cy="12" r="2.75" fill="#3F9A72" stroke="none"/></svg></li>
+    <li class="step done"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#1E2430" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17h1.5M7.5 17h2.5M13 17h8"/><circle cx="6" cy="17" r="1.5"/><circle cx="11.5" cy="17" r="1.5"/><path d="M14.5 10.5l2.25 2.25L21 8"/></svg></span><span class="txt"><span class="h">You close the loop</span><span class="p">How did it go? What&#8217;s next? Your answers feed back in, so it learns.</span></span></li>
   </ol>
   </div>
   <section class="story" aria-label="Why I built it">
